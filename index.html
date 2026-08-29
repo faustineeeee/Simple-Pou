@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Purrfect Day!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Make your it happy!</h1>
+    <div class="room">
+        <div class="pou"><span id="face">:|</span></div>
+    </div>
+    <div class="stats">
+        <div class="stat"><label>Hunger</label><div class="bar"><div class="progress" id="hunger-bar"></div></div></div>
+        <div class="stat"><label>Happiness</label><div class="bar"><div class="progress" id="happiness-bar"></div></div></div>
+        <div class="stat"><label>Cleanness</label><div class="bar"><div class="progress" id="cleanness"></div></div></div>
+    </div>
+    <div class="actions">
+        <button onclick="interactWithPou('food')">Food</button>
+        <button onclick="interactWithPou('clean')">Clean</button>
+        <button onclick="interactWithPou('play')">Play</button>
+
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
